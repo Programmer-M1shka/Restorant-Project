@@ -1,0 +1,62 @@
+<form [formGroup]="registration" (ngSubmit)="submitData()">
+  <section class="h-100"> 
+    <div class="container h-100">
+      <div class="row justify-content-sm-center h-100">
+        <div class="col-xxl-4 col-xl-5 col-lg-5 col-md-7 col-sm-9">
+          <div class="text-center my-5">
+            <img class="imageddd"  src="https://t4.ftcdn.net/jpg/02/92/20/37/360_F_292203735_CSsyqyS6A4Z9Czd4Msf7qZEhoxjpzZl1.jpg" alt="logo" width="300">
+          </div>
+          
+          <div class="card shadow-lg">
+            <div class="card-body p-5">
+              <h1 class="fs-4 card-title fw-bold mb-4">Register</h1>
+              <div class="needs-validation" novalidate="" autocomplete="off">
+                <div class="mb-3">
+                  <label class="mb-2 text-muted" for="name">Name  <i class="fa-solid fa-user"></i></label>
+                  <input  class="fff" type="text" formControlName="customerName">
+                  <p *ngIf="registration.get('customerName')?.dirty && registration.get('customerName')?.invalid" class="errorSMS">This field is required!</p>
+                  <div class="invalid-feedback">
+                    Name is required
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label class="mb-2 text-muted" for="email">E-Mail Address <i class="fa-solid fa-envelope"></i></label>
+                  <input class="fff" type="text" formControlName="customerEmail">
+                  <p *ngIf="registration.get('customerEmail')?.dirty && registration.get('customerEmail')?.invalid" class="errorSMS">Please enter a valid email address !</p>
+                  <div class="invalid-feedback">
+                    Email is invalid
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label class="mb-2 text-muted" for="password">Password <i class="fa-solid fa-lock"></i></label>
+                  <input class="fff" type="password" formControlName="customerPassword">
+                  <p *ngIf="registration.get('customerPassword')?.dirty && registration.get('customerPassword')?.invalid" class="errorSMS">Please enter 6 or more characters. Leading or trailing spaces will be ignored</p>
+                  <div class="invalid-feedback">
+                    Password is required
+                  </div>
+                </div>
+                
+                <p class="form-text text-muted mb-3">
+                  By registering you agree with our terms and condition.
+                </p>
+
+                <div class="align-items-center d-flex">
+                  <button (click)="submitData"  type="submit" class="btn btn-primary ms-auto">
+                    Register	
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</form>
+<body>
+    
+</body>
+
+

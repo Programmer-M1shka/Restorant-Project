@@ -1,0 +1,58 @@
+
+  <div class="container">
+      <div class="contactInfo"> 
+          <div>
+              <h2>Contact Info</h2>
+              <ul class="info">
+                  <li>
+                      <span><img src="https://contactuspage.netlify.app/images/location.png"></span>
+                      <span>184 Ippokratous Street<br>
+                          Athens, Gr<br>
+                          11472</span>
+                    
+                  </li>
+                  <li>
+                      <span><img src="https://contactuspage.netlify.app/images/mail.png"></span>
+                      <span><a href = "">Restourantgmail.com</a></span>
+                  </li>
+                  <li>
+                      <span><img src="https://contactuspage.netlify.app/images/call.png"></span>
+                      <span>995-943-921</span>
+                  </li>
+
+              </ul>
+          </div>
+      </div>
+      <form [formGroup]="contactus" (ngSubmit)="submitData()" >
+          <div  class="contactForm">
+              <h2>Send a Message</h2>
+              <div class="formBox">
+              <div class="inputBox w50">
+                  <input formControlName="saxeli"  type="text" name="" required>
+                  <span>First Name</span>
+              </div>
+              <div class="inputBox w50">
+                  <input formControlName="gvari"  type="text" required>
+                  <span>Last Name</span>
+              </div>
+              <div class="inputBox w50">
+                  <input formControlName="userEmail" type="email" required>
+                  <p *ngIf="contactus.get('userEmail')?.dirty && contactus.get('userEmail')?.invalid" class="errorSMS">Please enter a valid email address !</p>
+                  <span>Email Address</span>
+              </div>
+              <div class="inputBox w50">
+                  <input formControlName="MobileNumber" type="text" required>
+                  <p *ngIf="contactus.get('MobileNumber')?.dirty && contactus.get('MobileNumber')?.invalid" class="errorSMS">Max 9 Digit!</p>
+                  <span>Mobile Number</span>
+              </div>
+              <div class="inputBox w100">
+                  <textarea required></textarea>
+                  <span>Write your message here...</span>
+              </div>
+              <div class="inputBox w100">
+                <input type="submit" value="Send">
+            </div>
+          </div>
+      </div>
+    </form>
+  

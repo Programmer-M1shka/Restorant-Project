@@ -1,0 +1,166 @@
+#para{
+    display: flex !important;
+    justify-content: center !important;
+    gap: 100px !important;
+}
+i{
+    font-size: 18px;
+  
+    
+}
+
+.navbar-brand{
+color: white;
+font-size: 22px;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+border: 4px solid #fff;
+border-radius: 10px;
+background-color: black;
+font-weight: 600;
+letter-spacing: 3px;
+padding: 7px 5px;
+}
+nav{
+    background-color: #a4070e !important;
+    border: 2px solid black;
+}
+
+.nav-item a {
+    color: white !important;
+    font-size: 18px;
+  
+    
+    
+}
+
+.helloworld{
+  margin-left: 40px;
+   
+}
+
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animated-date {
+    width: 30%;
+    flex-wrap: wrap;
+    animation: fadeInUp 1s ease-in-out;
+    font-family: Arial, sans-serif;
+    font-size: 27px;
+    color: #fff;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 30px;
+    
+    
+}
+
+#hello{
+    font-size: 26px;
+    margin-left: 4px;
+    color: white;
+}
+
+@media (max-width: 1400px) {
+    .animated-date {
+        font-size: 22px;
+        margin-top: 45px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .animated-date {
+        font-size: 20px;
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 992px) {
+    .animated-date {
+        font-size: 18px;
+        margin-top: 35px;
+    }
+}
+
+@media (max-width: 768px) {
+    .animated-date {
+        font-size: 27px;
+        margin-top: 30px;
+        
+    }
+}
+
+@media (max-width: 576px) {
+    .animated-date {
+        font-size: 14px;
+        margin-top: 25px;
+        
+    }
+}
+
+@media (max-width: 400px) {
+    .animated-date {
+        font-size: 12px;
+        margin-top: 20px;
+    }
+}
+span{
+    padding-top: 1px;
+   padding-left: 9px;
+    background-color: rgb(8, 8, 8);
+    border: 2px solid #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    
+}
+.first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+#helloworld12{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+
+}
+
+
+
+
+#sachmeli{
+    font-size: 30px;
+}
+.removeitem{
+    padding: 0.6em 1rem;
+    border: 2px solid white;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 16px;
+    z-index: 1;
+    background-color: black;
+    font-family: inherit;
+    color: red;
+    font-weight: 600;
+}
+nav{
+    overflow-x: hidden;
+}

@@ -1,0 +1,170 @@
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    list-style: none;
+    margin: 30px 0;
+    font-weight: 600;
+    font-size: 17px;
+    flex-wrap: wrap;
+}
+li {
+    cursor: pointer;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+li {
+    padding: 8px;
+}
+
+.mimdinare {
+    background-color: red;
+    border: 6px solid black;
+    color: white;
+    padding: 10px 30px;
+    border-top-color: black;
+    border-bottom-color: black;
+    border-left-color: rgb(245, 9, 9);
+    border-right-color: rgb(245, 9, 9);
+    
+    
+}
+.button1 {
+    padding: 0.6em 1rem;
+   
+    border: 2px solid white;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 16px;
+    transition: .3s;
+    z-index: 1;
+    font-family: inherit;
+    color: red;
+    font-weight: 600;
+    
+    
+   }
+   
+   .button1::before {
+    content: '';
+    width: 0;
+    height: 300%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+    background: red;
+    transition: .5s ease;
+    display: block;
+    z-index: -1;
+   }
+   
+   .button1:hover::before {
+    width: 105%;
+   }
+   
+   .button1:hover {
+    color: #111;
+   }
+   input{
+    margin-left: 23px
+   }
+   
+  main{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .card1 {
+    background-color: #1f1010;
+    padding: 30px 50px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    max-width: 300px;
+    text-align: center;
+    transition: transform 0.2s ease-in-out;
+box-shadow:  20px 20px 60px #550202,
+             -20px -20px 60px #550202;
+}
+
+
+label{
+    color: #fff;
+    font-family: 600;
+    font-size: 15px;
+}
+.card:hover{
+   border: 1px solid black;
+}
+.button4 {
+    width: 180px;
+    height: 40px;
+    background-image: linear-gradient(#d1101a, #0b0a0a);
+    border: none;
+    border-radius: 50px;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    box-shadow: 1px 3px 0px rgb(14, 7, 6);
+    transition-duration: .3s;
+    text-decoration: none;
+  }
+  .card{
+    --background: linear-gradient(to left, #0b0a0a 0%, #d1101a 100%);
+   color: white;
+    padding: 5px;
+    border-radius: 1rem;
+    overflow: visible;
+    background: red;
+    background: var(--background);
+    position: relative;
+    z-index: 1;
+  }
+ .price{
+    font-size: 23px;
+    font-weight: 600;
+ }
+ .hello1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    font-size: 24px;
+    
+}
+
+.notFound {
+    width: 900px;
+    display: flex;
+    justify-content: center;
+    color: red;
+    font-size: 41px;
+    font-weight: bold;
+}
+.images1{
+ mix-blend-mode: multiply;
+ width: 50%;
+}
+::ng-deep.ngx-pagination a, .ngx-pagination button {
+    text-decoration: none !important;
+    border-radius: 15px !important;
+}
+::ng-deep.ngx-pagination .current{
+    border-radius: 15px;
+}

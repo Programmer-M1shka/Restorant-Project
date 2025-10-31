@@ -1,0 +1,51 @@
+<nav>
+    <ul>
+        <li (click)="showAllFoods()" [ngClass]="exactFood == 0 ? 'mimdinare' : ''">All</li>
+        <li (click)="filterByCategory(item.id)" [ngClass]="item.id === exactFood ? 'mimdinare' : ''" *ngFor="let item of categories">{{item.name}}</li>
+    </ul>
+</nav>
+
+<main>
+    <div class="card1">
+    <div class="inputBox">
+        <label for="">Spiciness: <span *ngIf="spicIndex">{{spicIndex}}</span><span *ngIf="!spicIndex">NOT CHANGED</span> </label>
+        <input type="range" value="-1" min="0" max="4" [(ngModel)]="spicIndex">
+    </div>
+    <div class="inputBox">
+        <label for="">Nuts ➤ </label>
+        <input type="checkbox" [(ngModel)]="nutsIndex">
+    </div>
+    <div class="inputBox">
+        <label for="">Vegetarian ➤ </label>
+        <input type="checkbox" [(ngModel)]="vegetarianIndex">
+    </div>
+    <br>
+    <button class="button1" (click)="filterByInputs()">Apply Filter <i class="fa-solid fa-magnifying-glass"></i></button>
+</div>
+</main>
+<br>
+<br>
+<!-- //washla -->
+<section>
+    <div *ngFor="let food of foodList | paginate : { itemsPerPage: itemsPerPage, currentPage: p }" class="card" style="width: 18rem;">  
+        <img [src]="food.image" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">{{food.name}}</h5>
+          <p class="price"><i class="fa-solid fa-money-bill"></i> {{food.price | currency: "EUR"}}</p>
+          <h6>Nuts: <i [ngStyle]="{'color': food.nuts? 'green' : 'red'}" class="fa-solid fa-{{food.nuts? 'check' : 'x'}}"></i></h6>
+          <h6>Vegetarian: <i [ngStyle]="{'color': food.vegeterian? 'green' : 'red'}" class="fa-solid fa-{{food.vegeterian? 'check' : 'x'}}"></i></h6>
+          <p>Spiciness : {{food.spiciness}}</p>
+         
+          <p class="card-text">some quick example text to build on the card title and make up the bulk of the card's content.</p>
+          <a (click)="addToCart(food.id, food.price)" class="button4"><i class="fa-solid fa-cart-plus"></i>Add To cart</a>
+        </div>
+      </div>
+      <div *ngIf="foodList == 0" class="notFound">
+        <img class="images1" src="https://cdn.dribbble.com/users/3512533/screenshots/14168376/web_1280___8_4x.jpg" alt="">
+    </div>
+</section>
+
+<div class="hello1">
+    <pagination-controls (pageChange)="p = $event"></pagination-controls>
+    </div>
+    <app-footer></app-footer>

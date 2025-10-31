@@ -1,0 +1,37 @@
+<table  class="table table-bordered">
+    <thead>
+      <tr>
+        <th colspan="2" scope="col">Product</th>
+        <th scope="col">Quantity</th>
+        <th scope="col">Price</th>
+        <th scope="col">Total</th>
+        <th scope="col">Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of cartList">
+        <td><img width="60" [src]="item.product.image" alt=""></td>
+        <td>{{item.product.name}}</td>
+        <td><button class="zd" (click)="increaseItem(item)"><i class="fa-solid fa-plus"></i></button> {{item.quantity}}  <button class="zd" (click)="decreaseItem(item)"><i class="fa-solid fa-minus"></i></button></td>
+        <td>{{item.product.price |currency: "EUR"}}</td>
+        <td>{{(item.product.price * item.quantity )|currency: "EUR" }}</td>
+        <td><Button  type="button" class="btn btn-danger" (click)="deleteMyItem(item.product.id)"><i class="fa-solid fa-trash"></i> Remove</Button></td>
+      </tr>   
+    </tbody>
+  </table>
+
+  <section>
+    <div *ngIf="cartList == 0">
+    <img  src="https://i.pinimg.com/564x/2e/ac/fa/2eacfa305d7715bdcd86bb4956209038.jpg" alt="">
+    <main>
+      <button class="empty" (click)="emptycard()">Shop Now</button>
+     </main>
+   </div>
+   </section>
+
+   <h1 *ngIf="totalPrice > 0"><td>Total Price: <span  class="global">{{totalPrice | currency: "EUR"}}</span></td></h1>
+  
+
+     
+   
+ 
